@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BizConnect - A Rede Social de Empresas</title>
+  <link rel="stylesheet" href="script.js">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="logo">BizConnect</div>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder=" Buscar empresas ou setores...">
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- Sidebar Esquerda - Perfil Personalizável -->
+    <aside>
+      <div class="card company-profile-card">
+        <!-- Foto de Perfil -->
+        <div class="avatar-container">
+          <img id="profileImg" class="profile-img" src="data:image/jpeg;base64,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" alt="Foto de Perfil">
+        </div>
+        <label for="imageUpload" class="upload-btn">Alterar Foto</label>
+        <input type="file" id="imageUpload" accept="image/*">
+
+        <!-- Informações do Perfil -->
+        <div class="profile-info">
+          <h3 id="displayProfileName">TechCorp Brasil</h3>
+          <p id="displayProfileRole">Desenvolvimento de Software</p>
+        </div>
+
+        <!-- Formação / Certificações -->
+        <div class="education-section">
+          <h4> Formação & Certificações</h4>
+          <p id="displayProfileEducation">ISO 9001 | Parceiro AWS Certified</p>
+        </div>
+
+        <button class="btn btn-outline edit-profile-btn" id="toggleEditBtn"> Editar Perfil</button>
+
+        <!-- Formulário de Edição (Oculto por padrão) -->
+        <div class="edit-form" id="editForm">
+          <label>Nome / Razão Social:</label>
+          <input type="text" id="inputName" value="TechCorp Brasil">
+
+          <label>Cargo / Segmento:</label>
+          <input type="text" id="inputRole" value="Desenvolvimento de Software">
+
+          <label>Formações / Certificações:</label>
+          <textarea id="inputEducation" rows="2">ISO 9001 | Parceiro AWS Certified</textarea>
+
+          <button class="btn" id="saveProfileBtn" style="margin-top: 10px; width: 100%;">Salvar Perfil</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Feed Central -->
+    <main>
+      <!-- Criar Post -->
+      <div class="card create-post">
+        <textarea id="postInput" placeholder="Compartilhe uma novidade da sua empresa, vaga ou projeto..."></textarea>
+        <div style="text-align: right;">
+          <button id="publishBtn" class="btn">Publicar</button>
+        </div>
+      </div>
+
+      <!-- Feed de Publicações -->
+      <div id="postsFeed">
+        <!-- Post Demonstrativo 1 -->
+        <div class="card post-card" data-company="Logística Express" data-category="Setor de Transportes Logistica">
+          <div class="post-header">
+            <img class="post-avatar-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_9aZyOaTa1fdFkeTgkqKPkyDWUz4C88no1J8PtHkJN2eSmC-4uLjwPTcq&s=10" alt="Avatar">
+            <div>
+              <strong class="company-name">Logística Express</strong>
+              <p style="font-size: 0.8rem; color: #777;">Há 2 horas • Setor de Transportes</p>
+            </div>
+          </div>
+          <div class="post-content">Estamos expandindo nossas rotas para a região Sul do país! Procurando parceiros locais para distribuição de última milha (last mile). Entre em contato via DM para agendarmos uma reunião.</div>
+          <div class="post-actions">
+            <button class="action-btn" onclick="toggleLike(this)">👍 Curtir (<span class="like-count">0</span>)</button>
+            <button class="action-btn"> Comentar</button>
+            <button class="action-btn"> Compartilhar</button>
+          </div>
+        </div>
+
+        <!-- Post Demonstrativo 2 -->
+        <div class="card post-card" data-company="InovaFintech" data-category="Serviços Financeiros Banco Fintech">
+          <div class="post-header">
+            <img class="post-avatar-img" src="https://via.placeholder.com/40/8e24aa/ffffff?text=FIN" alt="Avatar">
+            <div>
+              <strong class="company-name">InovaFintech</strong>
+              <p style="font-size: 0.8rem; color: #777;">Há 5 horas • Serviços Financeiros</p>
+            </div>
+          </div>
+          <div class="post-content">Lançamos nossa nova API de pagamentos corporativos! Empresas parceiras agora têm acesso a taxas diferenciadas para transações em lote.</div>
+          <div class="post-actions">
+            <button class="action-btn" onclick="toggleLike(this)"> Curtir (<span class="like-count">3</span>)</button>
+            <button class="action-btn"> Comentar</button>
+            <button class="action-btn"> Compartilhar</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Sidebar Direita -->
+    <aside>
+      <div class="card">
+        <h4>Empresas Recomendadas</h4>
+        
+        <div id="suggestionsList">
+          <div class="suggestion-item" data-company="SoftSolutions" data-category="TI & Cloud Tecnologia Software">
+            <div>
+              <strong class="company-name">SoftSolutions</strong>
+              <p style="font-size: 0.8rem; color: #777;">TI & Cloud</p>
+            </div>
+            <button class="btn btn-outline" onclick="toggleConnect(this)">Conectar</button>
+          </div>
+
+          <div class="suggestion-item" data-company="EcoEmbalagens" data-category="Sustentabilidade Embalagens Reciclagem">
+            <div>
+              <strong class="company-name">EcoEmbalagens</strong>
+              <p style="font-size: 0.8rem; color: #777;">Sustentabilidade</p>
+            </div>
+            <button class="btn btn-outline" onclick="toggleConnect(this)">Conectar</button>
+          </div>
+
+          <div class="suggestion-item" data-company="AgroData" data-category="Agronegócio Tecnologia Dados">
+            <div>
+              <strong class="company-name">AgroData</strong>
+              <p style="font-size: 0.8rem; color: #777;">Agronegócio & Dados</p>
+            </div>
+            <button class="btn btn-outline" onclick="toggleConnect(this)">Conectar</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+</body>
+</html>
